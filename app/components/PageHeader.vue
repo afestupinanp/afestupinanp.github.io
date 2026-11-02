@@ -6,8 +6,6 @@ const {
     typedJob,
     isTypingDone,
     isJobTypingDone,
-    fullName,
-    jobTitle,
 } = useTypingAnimation(
     () => t('home.welcoming'),
     () => t('home.my-name'),
@@ -16,29 +14,29 @@ const {
 // Reserve the width of the longest translation so switching locales
 // doesn't resize the container and shift the centered layout.
 const allNames = computed(() =>
-    locales.value.map(locale => getLocaleMessage(locale.code)?.home?.welcoming ?? '')
+    locales.value.map(locale => (getLocaleMessage(locale.code) as any)?.home?.welcoming ?? '')
 )
 const allJobs = computed(() =>
-    locales.value.map(locale => getLocaleMessage(locale.code)?.home?.['my-name'] ?? '')
+    locales.value.map(locale => (getLocaleMessage(locale.code) as any)?.home?.['my-name'] ?? '')
 )
 </script>
 
 <template>
-    <header class="mx-auto flex flex-col items-center gap-[50px] justify-center py-[50px]">
+    <header class="mx-auto flex w-full max-w-full flex-col items-center gap-[50px] justify-center overflow-hidden py-[50px]">
         <div class="w-full lg:w-fit text-center">
             <img src="/assets/me.jpeg" class="rounded-full w-[200px] !h-[200px] object-cover inline-block slide-up-animation border-4 border-primary" alt="Profile picture of Andrés Felipe Estupiñan" />
         </div>
-        <div class="w-full md:w-fit text-center overflow-hidden">
-            <p class="text-xl text-center lg:text-4xl slide-up-animation min-h-[1.5em]">
-                <span class="relative inline-block whitespace-nowrap introductory-text">
+        <div class="w-full min-w-0 max-w-full md:w-fit text-center overflow-hidden">
+            <p class="text-lg text-center lg:text-4xl slide-up-animation min-h-[1.5em]">
+                <span class="relative inline-block max-w-full whitespace-nowrap introductory-text">
                     <span class="invisible grid" aria-hidden="true">
                         <span v-for="name in allNames" :key="name" class="[grid-area:1/1]">{{ name }}</span>
                     </span>
                     <span class="absolute inset-0 text-center whitespace-nowrap">{{ typedName }}<span class="typing-cursor" :class="{ 'blink': isTypingDone }">|</span></span>
                 </span>
             </p>
-            <p class="text-lg text-center lg:text-2xl slide-up-animation min-h-[1.5em]">
-                <span class="relative inline-block whitespace-nowrap introductory-text">
+            <p class="text-base text-center lg:text-2xl slide-up-animation min-h-[1.5em]">
+                <span class="relative inline-block max-w-full whitespace-nowrap introductory-text">
                     <span class="invisible grid" aria-hidden="true">
                         <span v-for="job in allJobs" :key="job" class="[grid-area:1/1]">{{ job }}</span>
                     </span>

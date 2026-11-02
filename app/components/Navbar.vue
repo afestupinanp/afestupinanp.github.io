@@ -55,7 +55,7 @@
                     <CloseIcon v-else />
                 </button>
                 <img v-if="shouldAddClass" src="/assets/me.jpeg" class="w-6 h-6 rounded-full object-cover border border-primary" alt="Profile" />
-                <span class="font-bold text-sm">{{ $t(currentPageName) }}</span>
+                <span class="font-bold text-sm nav-monospaced overflow-ellipsis">{{ $t(currentPageName) }}</span>
             </div>
             <div v-if="shouldAddClass" class="flex items-center gap-2 text-base transition-all duration-300">
                 <a href="https://x.com/andrespelaez00" aria-label="Twitter/X link" target="_blank" rel="noopener noreferrer" class="hover:text-primary hover:drop-shadow-[0_0_8px_rgb(var(--color-primary)/0.55)] transition-all duration-200">
@@ -77,14 +77,14 @@
                 <NuxtLinkLocale
                     v-for="[navName, route] in Object.entries(ROUTES)"
                     :key="navName"
-                    class="nav-link font-bold"
+                    class="nav-link font-bold nav-monospaced"
                     active-class="nav-link-active"
                     :to="route"
                     @click="isMenuOpen = false"
                 >
                     {{ $t(navName) }}
                 </NuxtLinkLocale>
-                <a class="nav-link font-bold" :href="contactMailto">{{ $t('navbar.contact-me') }}</a>
+                <a class="nav-link font-bold nav-monospaced" :href="contactMailto">{{ $t('navbar.contact-me') }}</a>
             </div>
         </Transition>
 
@@ -100,13 +100,13 @@
                 <NuxtLinkLocale
                     v-for="[navName, route] in Object.entries(ROUTES)"
                     :key="navName"
-                    class="nav-link font-bold"
+                    class="nav-link font-bold nav-monospaced"
                     active-class="nav-link-active"
                     :to="route"
                 >
                     {{ $t(navName) }}
                 </NuxtLinkLocale>
-                <a class="nav-link font-bold" :href="contactMailto">{{ $t('navbar.contact-me') }}</a>
+                <a class="nav-link font-bold nav-monospaced" :href="contactMailto">{{ $t('navbar.contact-me') }}</a>
             </div>
 
             <!-- Right: social buttons (only when stickied) -->
@@ -127,9 +127,13 @@
 </template>
 
 <style scoped>
+
+.nav-monospaced {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
 .nav-link {
     position: relative;
-    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
     transition: color 0.2s ease-in-out, text-shadow 0.2s ease-in-out;
 }
 
@@ -146,13 +150,17 @@
     transition: transform 0.2s ease-in-out;
 }
 
-.nav-link:hover,
+.nav-link:hover {
+    color: rgb(var(--color-primary));
+    text-shadow: 0 0 20px rgb(var(--color-primary) / 0.55);
+}
+
+/* Active link: persistent underline only, no hover underline. */
 .nav-link-active {
     color: rgb(var(--color-primary));
     text-shadow: 0 0 20px rgb(var(--color-primary) / 0.55);
 }
 
-.nav-link:hover::after,
 .nav-link-active::after {
     transform: scaleX(1);
 }
