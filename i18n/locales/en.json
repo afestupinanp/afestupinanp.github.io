@@ -68,9 +68,16 @@
         "experiences": [
             {
                 "title": "Leanware",
+                "position": "Senior Software Engineer & Project Lead",
+                "location": "Bogotá, Colombia. Remote.",
+                "time": "December 2026 - Present",
+                "description": "As a Senior Software Engineer at Leanware, I design and build web applications using modern technologies for clients across different industries, while continuing my role as Project Lead, handling client communications, requirement gathering, task delegation and sprint planning for various projects."
+            },
+            {
+                "title": "Leanware",
                 "position": "Mid Full Stack Developer & Project Lead",
                 "location": "Bogotá, Colombia. En remoto.",
-                "time": "March 2025 - Present",
+                "time": "March 2025 - November 2026",
                 "description": "As a Mid Full Stack Developer at Leanware, my responsibilities include the development and maintenance of web applications using modern technologies for various clients across different industries. On June 2025, I was also offered the role of Project Lead, which involves communications with the clients, requirement gathering, task delegation and sprint planning for various projects across multiple industries."
             },
             {

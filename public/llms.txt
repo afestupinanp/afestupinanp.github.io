@@ -38,7 +38,11 @@ I am a **passionate, respectful, friendly, and kind** professional. I excel in t
 ## Working Experience
 
 ### Leanware
-**Mid Full Stack Developer & Project Lead** (March 2025 - Present)
+**Senior Software Engineer & Project Lead** (December 2026 - Present)
+* **Location:** Bogotá, Colombia, remote
+* **Responsibilities:** Design and build web applications using modern technologies for clients across different industries, while continuing as Project Lead with client communications, requirement gathering, task delegation, and sprint planning.
+
+**Mid Full Stack Developer & Project Lead** (March 2025 - November 2026)
 * **Location:** Bogotá, Colombia, remote
 * **Responsibilities:** Development and maintenance of web applications using modern technologies for various clients across different industries. On June 2025, promoted to Project Lead with responsibilities including client communications, requirement gathering, task delegation, and sprint planning for various projects across multiple industries.
 
