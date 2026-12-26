@@ -1,192 +1,192 @@
 {
-    "navbar": {
-        "home": "Inicio",
-        "about": "Acerca de mi",
-        "experience-skills": "Experiencia y habilidades",
-        "projects": "Proyectos",
-        "dark-theme": "Tema oscuro",
-        "language": "Idioma",
-        "contact-me": "Contáctame",
-        "contact-subject": "Interesado en hablar - vía web",
-        "blog": "Blog"
+  "navbar": {
+    "home": "Inicio",
+    "about": "Acerca de mi",
+    "experience-skills": "Experiencia y habilidades",
+    "projects": "Proyectos",
+    "dark-theme": "Tema oscuro",
+    "language": "Idioma",
+    "contact-me": "Contáctame",
+    "contact-subject": "Interesado en hablar - vía web",
+    "blog": "Blog"
+  },
+  "home": {
+    "welcoming": "Andrés Felipe Estupiñan Peláez",
+    "description": "Página de inicio del ingeniero de software Andrés Felipe Estupiñan Peláez: ingeniero con más de 7 años de experiencia con conocimientos en una variedad de áreas del desarrollo de software.",
+    "my-name": "Desarrollador de software full stack",
+    "title": "Inicio",
+    "sections": {
+      "my-knowledge": "Mis conocimientos y habilidades",
+      "stand-out-projects": "Proyectos destacados"
     },
-    "home": {
-        "welcoming": "Andrés Felipe Estupiñan Peláez",
-        "description": "Página de inicio del ingeniero de software Andrés Felipe Estupiñan Peláez: ingeniero con más de 7 años de experiencia con conocimientos en una variedad de áreas del desarrollo de software.",
-        "my-name": "Desarrollador de software full stack",
-        "title": "Inicio",
-        "sections": {
-            "my-knowledge": "Mis conocimientos y habilidades",
-            "stand-out-projects": "Proyectos destacados"
-        },
-        "icons": {
-            "full-stack": "Desarrollador full stack",
-            "full-stack-description": "Conocimiento en lenguajes de programación JavaScript/TypeScript, Java, PHP, C#, Python, Lua y Go",
-            "bilingual": "Desarrollador 100% bilingue",
-            "bilingual-description": "Habilidades de escritura, lectura y conversacionales de nivel C1 certificado por examen iTEP",
-            "experience-time": "7 años de experiencia",
-            "experience-time-description": "Tengo 7 años de experiencia en el mundo profesional del desarrollo de software",
-            "cicd": "Experiencia con CI/CD",
-            "cicd-description": "Tengo experiencia trabajando con Docker, GitLab CI/CD y GitHub Actions para entregar nuevas funcionalidades a los clientes"
-        }
+    "icons": {
+      "full-stack": "Desarrollador full stack",
+      "full-stack-description": "Conocimiento en lenguajes de programación JavaScript/TypeScript, Java, PHP, C#, Python, Lua y Go",
+      "bilingual": "Desarrollador 100% bilingue",
+      "bilingual-description": "Habilidades de escritura, lectura y conversacionales de nivel C1 certificado por examen iTEP",
+      "experience-time": "7 años de experiencia",
+      "experience-time-description": "Tengo 7 años de experiencia en el mundo profesional del desarrollo de software",
+      "cicd": "Experiencia con CI/CD",
+      "cicd-description": "Tengo experiencia trabajando con Docker, GitLab CI/CD y GitHub Actions para entregar nuevas funcionalidades a los clientes"
+    }
+  },
+  "projects": {
+    "nda-warning": "Importante: no todos los proyectos que he desarrollado se encuentran aquí debido a que quizás son considerados como información potencialmente sensible.",
+    "visit-page": "Visitar página",
+    "code-repo": "Ver repositorio de código",
+    "see-all": "Ver todos los proyectos",
+    "priverionplatform": {
+      "title": "Plataforma de Priverion",
+      "description": "Lideré el desarrollo de nuevos módulos y correcciones para la Plataforma de Priverion. La Plataforma de Priverion permite administrar la información de seguridad y protección de datos para cumplir con estándares como ISO27001 2022 y GDPR."
     },
-    "projects": {
-        "nda-warning": "Importante: no todos los proyectos que he desarrollado se encuentran aquí debido a que quizás son considerados como información potencialmente sensible.",
-        "visit-page": "Visitar página",
-        "code-repo": "Ver repositorio de código",
-        "see-all": "Ver todos los proyectos",
-        "priverionplatform": {
-            "title": "Plataforma de Priverion",
-            "description": "Lideré el desarrollo de nuevos módulos y correcciones para la Plataforma de Priverion. La Plataforma de Priverion permite administrar la información de seguridad y protección de datos para cumplir con estándares como ISO27001 2022 y GDPR."
-        },
-        "sipac": {
-            "title": "Sistema de Información Para el Aseguramiento de la Calidad (SIPAC)",
-            "description": "Proyecto desarrollado en conjunto con el equipo de desarrollo de software de la Universidad Santigo de Cali. Trabajé y lideré en el desarrollo de múltiples módulos para este sistema, incluyendo: la automatización de la creación de los correos electrónicos en Google, y luego en Microsoft 365; Proyección de Nömina Docente, nueva versión de la plataforma de proyectos de la DGI, carnets digitales y mucho más. Nueva versión y antigua versión realizadas con Laravel."
-        },
-        "apps": {
-            "title": "Pagos En Línea (APPS)",
-            "description": "Nueva versión del proyecto de Pagos En Línea para la Universidad Santiago de Cali, desarrollada en conjunto con el equipo de desarrollo. Se integra con PlacetoPay y el Sistema Financiero existente en la institución, incluye adicionalmente traducción al inglés al 100%, hecha en Laravel."
-        },
-        "ssmanager": {
-            "title": "Student School Manager (SSManager)",
-            "description": "Proyecto de grado creado con un compañero del colegio. Desarrollado para el Colegio San Francisco de Asís cuando tenía 16 años, permite realizar la gestión de las observaciones de los estudiantes del colegio. Desarrollado con PHP puro cuando estaba aprendiendo."
-        }
+    "sipac": {
+      "title": "Sistema de Información Para el Aseguramiento de la Calidad (SIPAC)",
+      "description": "Proyecto desarrollado en conjunto con el equipo de desarrollo de software de la Universidad Santigo de Cali. Trabajé y lideré en el desarrollo de múltiples módulos para este sistema, incluyendo: la automatización de la creación de los correos electrónicos en Google, y luego en Microsoft 365; Proyección de Nömina Docente, nueva versión de la plataforma de proyectos de la DGI, carnets digitales y mucho más. Nueva versión y antigua versión realizadas con Laravel."
     },
-    "blog": {
-        "description": "Explorando temas personales e ingeniería. Escrito por mí en mi tiempo libre :)",
-        "warning": "Este blog actualmente está disponible solo en inglés.",
-        "go-back": "Volver al listado de posts",
-        "recommended-song": " Canción recomendada para este post:"
+    "apps": {
+      "title": "Pagos En Línea (APPS)",
+      "description": "Nueva versión del proyecto de Pagos En Línea para la Universidad Santiago de Cali, desarrollada en conjunto con el equipo de desarrollo. Se integra con PlacetoPay y el Sistema Financiero existente en la institución, incluye adicionalmente traducción al inglés al 100%, hecha en Laravel."
     },
-    "about": {
-        "title": "Acerca de",
-        "myself": "Yo y cómo inicié con la programación",
-        "description": "Aprende acerca de Andrés Felipe Estupiñan Peláez, acerca de como comenzó su carrera y sus títulos académicos.",
-        "myself-description": "¡Un gusto! Mi nombre es Andrés Felipe Estupiñán Peláez. Soy un desarrollador de software de {years} años nacido en la ciudad de Santiago de Cali, Colombia. Mi interés por el desarrollo de software viene desde los 10 años, aunque no comencé a programar hasta que tenía 14 años.<br/><br/>Mi historia con la programación comenzó con el SA-MP, un mod multijugador para GTA San Andreas. Comencé a desarrollar un modo de juego usando el lenguaje de scripting llamado Pawn y lo compartía con mis amigos de clase.<br/><br/>También comencé a aprender sobre Visual Basic, luego con Java y C#, luego PHP y Python, y luego Lua.<br/><br/>Estudié en el Servicio Nacional de Aprendizaje, y, eventualmente en 2019, conseguí mi primer trabajo en la Universidad Santiago de Cali como desarrollador de software, al mismo tiempo que estudié la carrera de ingeniería de sistemas en la Universidad Nacional Abierta y a Distancia.<br/><br/>Apasionado de la tecnología, respetuoso, amistoso y amable, buen trabajo en equipo y siempre con buena disposición para aprender son cualidades que me caracterizan. Adquiero conocimientos rapidamente y me adapto fácil a las situaciones que se presenten.",
-        "abilities": "Habilidades técnicas",
-        "experience": "Experiencia Laboral",
-        "experiences": [
-            {
-                "title": "Leanware",
-                "position": "Ingeniero de Software Senior & Líder de Proyecto",
-                "location": "Bogotá, Colombia. En remoto.",
-                "time": "Diciembre 2026 - Presente",
-                "description": "Como Ingeniero de Software Senior en Leanware, diseño y desarrollo aplicaciones web utilizando tecnologías modernas para clientes en diferentes industrias, mientras continúo mi rol como Líder de Proyecto, encargándome de las comunicaciones con los clientes, la recopilación de requisitos, la delegación de tareas y la planeación de sprints para varios proyectos."
-            },
-            {
-                "title": "Leanware",
-                "position": "Mid Full Stack Developer & Project Lead",
-                "location": "Bogotá, Colombia. En remoto.",
-                "time": "Marzo 2025 - Noviembre 2026",
-                "description": "Como Desarrollador Full Stack en Leanware, mis responsabilidades incluyen el desarrollo y mantenimiento de aplicaciones web utilizando tecnologías modernas para varios clientes en diferentes industrias. En junio de 2025, también me ofrecieron el rol de Líder de Proyecto, que implica comunicaciones con los clientes, recopilación de requisitos, delegación de tareas y planeación de sprints para varios proyectos en múltiples industrias."
-            },
-            {
-                "title": "Priverion",
-                "position": "Lead Software Engineer",
-                "time": "Enero 2024 - Febrero 2025",
-                "description": "Como Lead Software Engineer (Ingeniero de Software Líder), mis tareas estaban relacionadas a liderar un equipo de ingenieros para mejorar y agregar nuevas funcionalidades a la Plataforma de Priverion. Mis responsabilidades iban desde atender reuniones para requerimientos, diseñar y planificar funcionalidades y sprints, realizar revisiones de código y brindar asesoría técnica al equipo.",
-                "location": "Suiza. En remoto."
-            },
-            {
-                "title": "Universidad Santiago de Cali",
-                "position": "Ingeniero de desarrollo",
-                "time": "Junio 2022 - Diciembre 2023",
-                "description": "Como ingeniero de desarrollo, mis labores correspondieron al liderazgo del equipo de desarrollo de software de la Universidad de hasta 7 personas. Atendí a reuniones, realicé capacitaciones, delegué responsabilidad y supervisé la ejecución de las actividades. Gestioné los servidores de los aplicativos desarrollados por el equipo, di mantenimiento el servidor de GitLab y las imágenes de Docker existentes, y codifiqué ciertos elementos.",
-                "location": "Cali, Colombia. En oficina."
-            },
-            {
-                "title": "Universidad Santiago de Cali",
-                "position": "Desarrollador de software",
-                "time": "Febrero 2020 - Junio 2022",
-                "description": "Como desarrollador de software, me encargué de traducir los requerimientos solicitados por el ingeniero de desarrollo para crear módulos y soluciones eficientes y de alta calidad.",
-                "location": "Cali, Colombia. En oficina."
-            },
-            {
-                "title": "Universidad Santiago de Cali",
-                "position": "Aprendiz SENA",
-                "time": "Junio 2019 - Diciembre 2019",
-                "description": "Como aprendiz SENA, me capacité en el framework Laravel y las herramientas necesarias para realizar mis labores. Mis labores fueron escribir código eficiente y óptimo para brindar soluciones a los requerimientos solicitados por el ingeniero de desarrollo.",
-                "location": "Cali, Colombia. En oficina."
-            }
-        ],
-        "academic": "Títulos académicos",
-        "academics": [
-            {
-                "title": "Ingeniero de sistemas",
-                "time": "Marzo 2020 - Diciembre 2024",
-                "location": "Universidad Nacional Abierta y a Distancia"
-            },
-            {
-                "title": "Tecnólogo en Análisis y Desarrollo de Sistemas de Información",
-                "time": "Diciembre 2017 - Diciembre 2019",
-                "location": "Servicio Nacional de Aprendizaje SENA"
-            }
-        ],
-        "certifications": [
-            {
-                "title": "Claude Certified Architect",
-                "time": "Septiembre 2026",
-                "location": "Anthropic"
-            }
-        ],
-        "certifications-title": "Certificaciones",
-        "courses": [
-            {
-                "title": "Claude Code in Action",
-                "time": "Febrero 2026",
-                "location": "Anthropic"
-            },
-            {
-                "title": "Introduction to Agent Skills",
-                "time": "Mayo 2026",
-                "location": "Anthropic"
-            },
-            {
-                "title": "Building with the Claude API",
-                "time": "Mayo 2026",
-                "location": "Anthropic"
-            },
-            {
-                "title": "Introduction to the Model Context Protocol",
-                "time": "Mayo 2026",
-                "location": "Anthropic"
-            },
-            {
-                "title": "LangChain - Develop AI Agents with LangChain & LangGraph",
-                "time": "Agosto 2025",
-                "location": "Udemy"
-            },
-            {
-                "title": "Curso de Inteligencia Emocional para Líderes",
-                "time": "Mayo 2024",
-                "location": "Platzi"
-            },
-            {
-                "title": "Google Cloud Computing Foundations: Cloud Computing Fundamentals; Data, ML, and AI in Google Cloud; Networking & Security in Google Cloud; Infrastructure in Google Cloud",
-                "time": "Diciembre 2023",
-                "location": "Google (en alianza con MinTIC de Colombia)"
-            },
-            {
-                "title": "Microsoft Scrum Foundations",
-                "time": "Diciembre 2023",
-                "location": "Intelligent Training (en alianza con MinTIC de Colombia)"
-            }
-        ],
-        "courses-title": "Cursos",
-        "soft-skills": "Habilidades Blandas",
-        "abilities-category-programming-language": "Lenguajes de programación",
-        "abilities-category-frameworks": "Frameworks",
-        "abilities-category-ui": "UI",
-        "abilities-category-operating-systems": "Sistemas operativos",
-        "abilities-category-tools": "Herramientas",
-        "abilities-category-devops": "DevOps",
-        "abilities-category-databases": "Bases de datos",
-        "abilities-category-testing": "Pruebas automatizadas",
-        "abilities-category-ai-frameworks": "Frameworks de inteligencia artificial"
-    },
-    "not-found": "La página que buscabas no ha sido encontrada.",
-    "soon": "Esta página está siendo construida y será cargada pronto.",
-    "unknown-error": "Error desconocido",
-    "experience-description": "Revisa la experiencia laboral del ingeniero Andrés Felipe Estupiñan Peláez.",
-    "footer-check-how": "¡Mira como se hizo esta página!"
+    "ssmanager": {
+      "title": "Student School Manager (SSManager)",
+      "description": "Proyecto de grado creado con un compañero del colegio. Desarrollado para el Colegio San Francisco de Asís cuando tenía 16 años, permite realizar la gestión de las observaciones de los estudiantes del colegio. Desarrollado con PHP puro cuando estaba aprendiendo."
+    }
+  },
+  "blog": {
+    "description": "Explorando temas personales e ingeniería. Escrito por mí en mi tiempo libre :)",
+    "warning": "Este blog actualmente está disponible solo en inglés.",
+    "go-back": "Volver al listado de posts",
+    "recommended-song": " Canción recomendada para este post:"
+  },
+  "about": {
+    "title": "Acerca de",
+    "myself": "Yo y cómo inicié con la programación",
+    "description": "Aprende acerca de Andrés Felipe Estupiñan Peláez, acerca de como comenzó su carrera y sus títulos académicos.",
+    "myself-description": "¡Un gusto! Mi nombre es Andrés Felipe Estupiñán Peláez. Soy un desarrollador de software de {years} años nacido en la ciudad de Santiago de Cali, Colombia. Mi interés por el desarrollo de software viene desde los 10 años, aunque no comencé a programar hasta que tenía 14 años.<br/><br/>Mi historia con la programación comenzó con el SA-MP, un mod multijugador para GTA San Andreas. Comencé a desarrollar un modo de juego usando el lenguaje de scripting llamado Pawn y lo compartía con mis amigos de clase.<br/><br/>También comencé a aprender sobre Visual Basic, luego con Java y C#, luego PHP y Python, y luego Lua.<br/><br/>Estudié en el Servicio Nacional de Aprendizaje, y, eventualmente en 2019, conseguí mi primer trabajo en la Universidad Santiago de Cali como desarrollador de software, al mismo tiempo que estudié la carrera de ingeniería de sistemas en la Universidad Nacional Abierta y a Distancia.<br/><br/>Apasionado de la tecnología, respetuoso, amistoso y amable, buen trabajo en equipo y siempre con buena disposición para aprender son cualidades que me caracterizan. Adquiero conocimientos rapidamente y me adapto fácil a las situaciones que se presenten.",
+    "abilities": "Habilidades técnicas",
+    "experience": "Experiencia Laboral",
+    "experiences": [
+      {
+        "title": "Leanware",
+        "position": "Ingeniero de Software Senior & Líder de Proyecto",
+        "location": "Bogotá, Colombia. En remoto.",
+        "time": "Diciembre 2026 - Presente",
+        "description": "Como Ingeniero de Software Senior en Leanware, diseño y desarrollo aplicaciones web utilizando tecnologías modernas para clientes en diferentes industrias, mientras continúo mi rol como Líder de Proyecto, encargándome de las comunicaciones con los clientes, la recopilación de requisitos, la delegación de tareas y la planeación de sprints para varios proyectos."
+      },
+      {
+        "title": "Leanware",
+        "position": "Mid Full Stack Developer & Project Lead",
+        "location": "Bogotá, Colombia. En remoto.",
+        "time": "Marzo 2025 - Noviembre 2026",
+        "description": "Como Desarrollador Full Stack en Leanware, mis responsabilidades incluyen el desarrollo y mantenimiento de aplicaciones web utilizando tecnologías modernas para varios clientes en diferentes industrias. En junio de 2025, también me ofrecieron el rol de Líder de Proyecto, que implica comunicaciones con los clientes, recopilación de requisitos, delegación de tareas y planeación de sprints para varios proyectos en múltiples industrias."
+      },
+      {
+        "title": "Priverion",
+        "position": "Lead Software Engineer",
+        "time": "Enero 2024 - Febrero 2025",
+        "description": "Como Lead Software Engineer (Ingeniero de Software Líder), mis tareas estaban relacionadas a liderar un equipo de ingenieros para mejorar y agregar nuevas funcionalidades a la Plataforma de Priverion. Mis responsabilidades iban desde atender reuniones para requerimientos, diseñar y planificar funcionalidades y sprints, realizar revisiones de código y brindar asesoría técnica al equipo.",
+        "location": "Suiza. En remoto."
+      },
+      {
+        "title": "Universidad Santiago de Cali",
+        "position": "Ingeniero de desarrollo",
+        "time": "Junio 2022 - Diciembre 2023",
+        "description": "Como ingeniero de desarrollo, mis labores correspondieron al liderazgo del equipo de desarrollo de software de la Universidad de hasta 7 personas. Atendí a reuniones, realicé capacitaciones, delegué responsabilidad y supervisé la ejecución de las actividades. Gestioné los servidores de los aplicativos desarrollados por el equipo, di mantenimiento el servidor de GitLab y las imágenes de Docker existentes, y codifiqué ciertos elementos.",
+        "location": "Cali, Colombia. En oficina."
+      },
+      {
+        "title": "Universidad Santiago de Cali",
+        "position": "Desarrollador de software",
+        "time": "Febrero 2020 - Junio 2022",
+        "description": "Como desarrollador de software, me encargué de traducir los requerimientos solicitados por el ingeniero de desarrollo para crear módulos y soluciones eficientes y de alta calidad.",
+        "location": "Cali, Colombia. En oficina."
+      },
+      {
+        "title": "Universidad Santiago de Cali",
+        "position": "Aprendiz SENA",
+        "time": "Junio 2019 - Diciembre 2019",
+        "description": "Como aprendiz SENA, me capacité en el framework Laravel y las herramientas necesarias para realizar mis labores. Mis labores fueron escribir código eficiente y óptimo para brindar soluciones a los requerimientos solicitados por el ingeniero de desarrollo.",
+        "location": "Cali, Colombia. En oficina."
+      }
+    ],
+    "academic": "Títulos académicos",
+    "academics": [
+      {
+        "title": "Ingeniero de sistemas",
+        "time": "Marzo 2020 - Diciembre 2024",
+        "location": "Universidad Nacional Abierta y a Distancia"
+      },
+      {
+        "title": "Tecnólogo en Análisis y Desarrollo de Sistemas de Información",
+        "time": "Diciembre 2017 - Diciembre 2019",
+        "location": "Servicio Nacional de Aprendizaje SENA"
+      }
+    ],
+    "certifications": [
+      {
+        "title": "Claude Certified Architect",
+        "time": "Septiembre 2026",
+        "location": "Anthropic"
+      }
+    ],
+    "certifications-title": "Certificaciones",
+    "courses": [
+      {
+        "title": "Claude Code in Action",
+        "time": "Febrero 2026",
+        "location": "Anthropic"
+      },
+      {
+        "title": "Introduction to Agent Skills",
+        "time": "Mayo 2026",
+        "location": "Anthropic"
+      },
+      {
+        "title": "Building with the Claude API",
+        "time": "Mayo 2026",
+        "location": "Anthropic"
+      },
+      {
+        "title": "Introduction to the Model Context Protocol",
+        "time": "Mayo 2026",
+        "location": "Anthropic"
+      },
+      {
+        "title": "LangChain - Develop AI Agents with LangChain & LangGraph",
+        "time": "Agosto 2025",
+        "location": "Udemy"
+      },
+      {
+        "title": "Curso de Inteligencia Emocional para Líderes",
+        "time": "Mayo 2024",
+        "location": "Platzi"
+      },
+      {
+        "title": "Google Cloud Computing Foundations: Cloud Computing Fundamentals; Data, ML, and AI in Google Cloud; Networking & Security in Google Cloud; Infrastructure in Google Cloud",
+        "time": "Diciembre 2023",
+        "location": "Google (en alianza con MinTIC de Colombia)"
+      },
+      {
+        "title": "Microsoft Scrum Foundations",
+        "time": "Diciembre 2023",
+        "location": "Intelligent Training (en alianza con MinTIC de Colombia)"
+      }
+    ],
+    "courses-title": "Cursos",
+    "soft-skills": "Habilidades Blandas",
+    "abilities-category-programming-language": "Lenguajes de programación",
+    "abilities-category-frameworks": "Frameworks",
+    "abilities-category-ui": "UI",
+    "abilities-category-operating-systems": "Sistemas operativos",
+    "abilities-category-tools": "Herramientas",
+    "abilities-category-devops": "DevOps",
+    "abilities-category-databases": "Bases de datos",
+    "abilities-category-testing": "Pruebas automatizadas",
+    "abilities-category-ai-frameworks": "Frameworks de inteligencia artificial"
+  },
+  "not-found": "La página que buscabas no ha sido encontrada.",
+  "soon": "Esta página está siendo construida y será cargada pronto.",
+  "unknown-error": "Error desconocido",
+  "experience-description": "Revisa la experiencia laboral del ingeniero Andrés Felipe Estupiñan Peláez.",
+  "footer-check-how": "¡Mira como se hizo esta página!"
 }

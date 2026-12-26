@@ -1,81 +1,80 @@
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-
 :root {
-    --page-max-width: 1500px;
-    /* Primary brand color as RGB channels so Tailwind alpha modifiers work. */
-    --color-primary: 52 211 153;
+  --page-max-width: 1500px;
+  /* Primary brand color as RGB channels so Tailwind alpha modifiers work. */
+  --color-primary: 52 211 153;
 }
 
 .page-max-width {
-    width: 100%;
-    margin-left: auto;
-    margin-right: auto;
-    max-width: var(--page-max-width);
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: var(--page-max-width);
 }
 
 html {
-    font-family: "DM Sans", "Inter", system-ui;
+  font-family: "DM Sans", "Inter", system-ui;
 }
 
 .slide-up-animation {
-    animation: slideInFromBottom 1s ease-in-out;
-    animation-fill-mode: forwards;
+  animation: slideInFromBottom 1s ease-in-out;
+  animation-fill-mode: forwards;
 }
 
 .slide-left-animation {
-    animation: slideInFromRight 1s ease-in-out;
-    animation-fill-mode: forwards;
+  animation: slideInFromRight 1s ease-in-out;
+  animation-fill-mode: forwards;
 }
 
 .hover-zoom {
-    transition: ease-in-out 1s;
-    transform: scale(1.05);
+  transition: ease-in-out 1s;
+  transform: scale(1.05);
 }
 
 .hover-zoom:hover {
-    transform: scale(1.1);
+  transform: scale(1.1);
 }
 
 .glow {
-    text-shadow: 0 0 20px rgb(var(--color-primary) / 0.55);
+  text-shadow: 0 0 20px rgb(var(--color-primary) / 0.55);
 }
 
 .badge-red {
-    @apply bg-red-800;
+  @apply bg-red-800;
 }
 
 .badge-green {
-    @apply bg-green-800;
+  @apply bg-green-800;
 }
 
 .badge-blue {
-    @apply bg-blue-800;
+  @apply bg-blue-800;
 }
 
 .badge-dark {
-    @apply bg-gray-900;
+  @apply bg-gray-900;
 }
 
 .badge-yellow {
-    @apply bg-yellow-800;
+  @apply bg-yellow-800;
 }
 
 ::selection {
-    background-color: #1c366b;
-    color: #FFFFFF;
+  background-color: #1c366b;
+  color: #ffffff;
 }
 
 :root {
-    --error-circle-color: rgba(255, 255, 255, 0.7);
+  --error-circle-color: rgba(255, 255, 255, 0.7);
 }
 
 .bg-animate-scroll {
-    animation: bg-scroll 1s linear infinite;
+  animation: bg-scroll 1s linear infinite;
 }
 
 .error-circle {
@@ -103,19 +102,29 @@ html {
 }
 
 .video-container {
-    @apply sm:w-full lg:w-[75%] h-0 relative pb-[56.25%] mx-auto;
+  @apply sm:w-full lg:w-[75%] h-0 relative pb-[56.25%] mx-auto;
 }
 
 .video-container iframe {
-    @apply absolute top-0 left-0 w-full h-full;
+  @apply absolute top-0 left-0 w-full h-full;
 }
 
 @keyframes moveCircle {
-  0% { transform: translate(-50%, -50%) translate(0, 0); }
-  25% { transform: translate(-50%, -50%) translate(100px, 50px); }
-  50% { transform: translate(-50%, -50%) translate(-80px, 120px); }
-  75% { transform: translate(-50%, -50%) translate(150px, -30px); }
-  100% { transform: translate(-50%, -50%) translate(0, 0); }
+  0% {
+    transform: translate(-50%, -50%) translate(0, 0);
+  }
+  25% {
+    transform: translate(-50%, -50%) translate(100px, 50px);
+  }
+  50% {
+    transform: translate(-50%, -50%) translate(-80px, 120px);
+  }
+  75% {
+    transform: translate(-50%, -50%) translate(150px, -30px);
+  }
+  100% {
+    transform: translate(-50%, -50%) translate(0, 0);
+  }
 }
 
 @keyframes pulseGlow {
@@ -137,25 +146,25 @@ html {
 }
 
 @keyframes slideInFromBottom {
-    0% {
-        transform: translateY(50%);
-        opacity: 0;
-    }
-    100% {
-        transform: translateY(0);
-        opacity: 1;
-    }
+  0% {
+    transform: translateY(50%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
 }
 
 @keyframes slideInFromRight {
-    0% {
-        transform: translateX(10%);
-        opacity: 0;
-    }
-    100% {
-        transform: translateX(0);
-        opacity: 1;
-    }
+  0% {
+    transform: translateX(10%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
 }
 
 @keyframes waveDriftMain {
@@ -176,13 +185,12 @@ html {
   }
 }
 
-
 .wave-container-1 {
   animation: waveDriftMain 7s linear infinite alternate;
 }
 
 .prose img {
-    @apply lg:w-full w-[75%] h-auto text-center;
+  @apply lg:w-full w-[75%] h-auto text-center;
 }
 
 .wave-container-2 {
@@ -190,70 +198,70 @@ html {
 }
 
 .prose {
-    @apply text-gray-900 dark:text-gray-100;
+  @apply text-gray-900 dark:text-gray-100;
 }
 
 .prose h1 {
-    @apply text-4xl font-bold mt-10 mb-6 text-gray-900 dark:text-white;
+  @apply text-4xl font-bold mt-10 mb-6 text-gray-900 dark:text-white;
 }
 
 .prose h2 {
-    @apply text-3xl font-bold mt-8 mb-4 text-gray-900 dark:text-white;
+  @apply text-3xl font-bold mt-8 mb-4 text-gray-900 dark:text-white;
 }
 
 .prose h3 {
-    @apply text-2xl font-bold mt-6 mb-3 text-gray-900 dark:text-white;
+  @apply text-2xl font-bold mt-6 mb-3 text-gray-900 dark:text-white;
 }
 
 .prose h4 {
-    @apply text-xl font-bold mt-5 mb-3 text-gray-900 dark:text-white;
+  @apply text-xl font-bold mt-5 mb-3 text-gray-900 dark:text-white;
 }
 
 .prose h5 {
-    @apply text-lg font-bold mt-4 mb-2 text-gray-900 dark:text-white;
+  @apply text-lg font-bold mt-4 mb-2 text-gray-900 dark:text-white;
 }
 
 .prose h6 {
-    @apply text-base font-bold mt-4 mb-2 text-gray-900 dark:text-white;
+  @apply text-base font-bold mt-4 mb-2 text-gray-900 dark:text-white;
 }
 
 .prose p {
-    @apply mb-4 leading-relaxed;
+  @apply mb-4 leading-relaxed;
 }
 
 .prose ul,
 .prose ol {
-    @apply list-inside ml-2;
+  @apply list-inside ml-2;
 }
 
 .prose ul {
-    @apply list-disc;
+  @apply list-disc;
 }
 
 .prose li {
-    @apply mb-2;
+  @apply mb-2;
 }
 
 .prose code {
-    @apply bg-gray-100 dark:bg-gray-800 px-2 py-1 rounded text-sm font-mono;
+  @apply bg-gray-100 dark:bg-gray-800 px-2 py-1 rounded text-sm font-mono;
 }
 
 .prose pre {
-    @apply bg-gray-900 dark:bg-gray-950 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4;
+  @apply bg-gray-900 dark:bg-gray-950 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4;
 }
 
 .prose pre code {
-    @apply bg-transparent px-0 py-0;
+  @apply bg-transparent px-0 py-0;
 }
 
 .prose blockquote {
-    @apply border-l-4 border-blue-500 pl-4 italic text-gray-600 dark:text-gray-400 my-4;
+  @apply border-l-4 border-blue-500 pl-4 italic text-gray-600 dark:text-gray-400 my-4;
 }
 
 .prose a {
-    @apply text-white underline;
+  @apply text-white underline;
 }
 
 .prose img {
-    @apply rounded-lg my-4 max-w-full;
+  @apply rounded-lg my-4 max-w-full;
 }

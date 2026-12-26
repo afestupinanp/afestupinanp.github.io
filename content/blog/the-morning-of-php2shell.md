@@ -67,5 +67,3 @@ There's quite a few things wrong that happened here:
 1. The PHP Team should've started rolling out the versions earlier. I know I know, the public disclosure was scheduled at that time, but if you checked on Twitter that day anyway, someone had already leaked the PoC (whether it was a working one or not)
 2. The PHP Team should've sent the versions early for Docker Images to start updating, or for vendors to start patching ahead of time.
 3. Why does Docker's PHP official image repo have a mandatory step for commenting into the PR? lol.
-
-

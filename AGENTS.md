@@ -35,6 +35,8 @@ app/
   utils/                  Auto-imported helpers (general.ts, schema-org.ts)
   enums/                  Default-exported TS enums (AcademicCategory, SkillType)
   interfaces/             Default-exported TS interfaces (Academic, Experience, ...)
+  types/                  Default-exported TS type aliases and component prop types
+  classes/                Default-exported TS classes (create when needed)
   info-sources/           Static JSON data rendered by pages/components
 content/blog/             Markdown blog posts (English only)
 i18n/locales/             en.json and es.json translation files
@@ -52,7 +54,12 @@ tailwind.config.ts        `darkMode: 'class'`, `primary` color token
 - Linting is enforced by `pnpm lint` (oxlint defaults: `correctness` rules as warnings, plus unicorn/typescript/oxc plugins). Fix warnings rather than suppressing them; use `// oxlint-disable-next-line <rule>` only when a rule is a genuine false positive.
 - Props are declared with type-only `defineProps<{ ... }>()`; use `withDefaults(...)` when defaults are needed (see `Card.vue`, `SectionSeparator.vue`).
 - Components, composables, and utils are auto-imported by Nuxt. Some existing files still import them explicitly; either works, but prefer auto-import for new code. Explicit imports are still needed for types, enums, JSON data, and `@/utils/schema-org` helpers.
-- Shared types live in `app/interfaces/` (default export), enums in `app/enums/` (default export). Keep data-shape types next to the data they describe.
+- **Type separation**: every type definition lives in its own file under `app/` — never declare `interface`, `type`, or `class` inline in a `.vue` file, composable, util, or another type file. One declaration per file, default-exported, filename matching the declaration (`PascalCase.ts`):
+  - `app/interfaces/` — `interface` declarations (data shapes such as `Academic`, `Experience`, `SkillInfo`, `SoftSkill`, and component prop interfaces such as `FeaturedProjectInfo`, `SpotifyPlayerProps`).
+  - `app/types/` — `type` aliases (e.g. `JsonLdSchema`, `BreadcrumbItem`, `BlogPostingSchemaInput`).
+  - `app/classes/` — `class` declarations (currently empty; create files here when a class is needed).
+  - `app/enums/` — `enum` declarations (`AcademicCategory`, `SkillType`).
+    Import them with `import type X from "@/interfaces/X"` (or `@/types/X`, `@/enums/X`). These folders are not auto-imported, so imports are always explicit. Small inline object types in `defineProps<{ ... }>()` are the one exception — extract them to `app/interfaces/` once they are reused or have more than one field.
 - Use `computed`, `ref`, `onMounted`, etc. without importing them in SFCs (Nuxt auto-imports Vue APIs). In plain `.ts` modules (e.g. composables), import from `'vue'` explicitly.
 - Prefer `const` arrow functions for helpers in `utils/`; composables are named `useXxx` and return refs/computeds.
 - Avoid `any`; when reading locale messages dynamically, cast narrowly (see `PageHeader.vue`).
@@ -108,7 +115,7 @@ tailwind.config.ts        `darkMode: 'class'`, `primary` color token
 
 ## Known quirks
 
-- `app/components/Timeline.vue` and `TimelineEvent.vue` are unused and import a non-existent `@/interfaces/TimelineEventInterface`. Leave them alone unless the task is about them.
+- `app/components/Timeline.vue` and `TimelineEvent.vue` are unused and import a non-existent `@/interfaces/TimelineEventInterface`. Leave them alone unless the task is about them (if you do touch them, create the missing interface file under `app/interfaces/`).
 - `app/pages/experience.vue` passes a stray `title` attribute to `<Card>`; harmless, but don't copy the pattern.
 - `assets/css/tailwind.css` imports `Poppins` in the Google Fonts URL but it is not used; `DM Sans` is the body font.
 - `public/llms.txt` and `public/robots.txt` are static files served as-is.
