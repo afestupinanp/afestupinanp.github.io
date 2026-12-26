@@ -17,8 +17,7 @@ export default defineNuxtConfig({
     },
   },
   i18n: {
-    baseUrl:
-      process.env.NUXT_PUBLIC_BASE_URL,
+    baseUrl: process.env.NUXT_PUBLIC_BASE_URL,
     compilation: {
       strictMessage: false,
     },
