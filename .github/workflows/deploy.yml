@@ -15,6 +15,14 @@ jobs:
     name: Build app
     runs-on: ubuntu-latest
     environment: production
+    env:
+      NUXT_PUBLIC_BASE_URL: ${{ vars.NUXT_PUBLIC_BASE_URL }}
+      NUXT_PUBLIC_EMAIL_ADDRESS: ${{ vars.NUXT_PUBLIC_EMAIL_ADDRESS }}
+      NUXT_PUBLIC_REPOSITORY_URL: ${{ vars.NUXT_PUBLIC_REPOSITORY_URL }}
+      NUXT_PUBLIC_SOCIAL_X: ${{ vars.NUXT_PUBLIC_SOCIAL_X }}
+      NUXT_PUBLIC_SOCIAL_GITHUB: ${{ vars.NUXT_PUBLIC_SOCIAL_GITHUB }}
+      NUXT_PUBLIC_SOCIAL_GITLAB: ${{ vars.NUXT_PUBLIC_SOCIAL_GITLAB }}
+      NUXT_PUBLIC_SOCIAL_LINKEDIN: ${{ vars.NUXT_PUBLIC_SOCIAL_LINKEDIN }}
 
     steps:
       - name: Checkout
@@ -24,6 +32,19 @@ jobs:
         uses: actions/setup-node@v6
         with:
           node-version: "24.x"
+
+      - name: Create .env file
+        run: |
+          : > .env
+          while IFS='=' read -r key _; do
+            case "$key" in ""|\#*) continue ;; esac
+            value="$(printenv "$key" || true)"
+            if [ -z "$value" ]; then
+              echo "::error::Missing value for $key"
+              exit 1
+            fi
+            printf '%s="%s"\n' "$key" "$value" >> .env
+          done < .env.example
 
       - name: Install dependencies
         working-directory: .
