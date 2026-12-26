@@ -1,13 +1,33 @@
 {
   "name": "nuxt",
-  "type": "module",
   "private": true,
+  "type": "module",
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix"
+  },
+  "dependencies": {
+    "@nuxt/content": "^3.17.1",
+    "@nuxtjs/i18n": "^10.8.0",
+    "@nuxtjs/sitemap": "^7.6.2",
+    "@nuxtjs/tailwindcss": "^6.14.0",
+    "better-sqlite3": "^12.11.1",
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.48",
+    "vue-router": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "sass": "^1.109.0"
   },
   "engines": {
     "node": ">=24.0.0"
@@ -18,19 +38,5 @@
       "better-sqlite3",
       "esbuild"
     ]
-  },
-  "dependencies": {
-    "@nuxt/content": "^3.13.0",
-    "@nuxtjs/i18n": "^10.3.0",
-    "@nuxtjs/sitemap": "^7.6.0",
-    "@nuxtjs/tailwindcss": "^6.14.0",
-    "better-sqlite3": "^12.10.0",
-    "nuxt": "^4.4.5",
-    "vue": "^3.5.34",
-    "vue-router": "^4.6.4"
-  },
-  "devDependencies": {
-    "@types/node": "^24.12.4",
-    "sass": "^1.99.0"
   }
 }

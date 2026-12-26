@@ -64,6 +64,9 @@
                 <a href="https://github.com/afestupinanp" aria-label="GitHub link" target="_blank" rel="noopener noreferrer" class="hover:text-primary hover:drop-shadow-[0_0_8px_rgb(var(--color-primary)/0.55)] transition-all duration-200">
                     <i class="fa-brands fa-github"></i>
                 </a>
+                <a href="https://gitlab.com/afestupinanp" aria-label="GitLab link" target="_blank" rel="noopener noreferrer" class="hover:text-primary hover:drop-shadow-[0_0_8px_rgb(var(--color-primary)/0.55)] transition-all duration-200">
+                    <i class="fa-brands fa-gitlab"></i>
+                </a>
                 <a href="https://linkedin.com/in/andrespelaez00" aria-label="LinkedIn link" target="_blank" rel="noopener noreferrer" class="hover:text-primary hover:drop-shadow-[0_0_8px_rgb(var(--color-primary)/0.55)] transition-all duration-200">
                     <i class="fa-brands fa-linkedin"></i>
                 </a>
@@ -116,6 +119,9 @@
                 </a>
                 <a href="https://github.com/afestupinanp" aria-label="GitHub link" target="_blank" rel="noopener noreferrer" class="hover:text-primary hover:drop-shadow-[0_0_8px_rgb(var(--color-primary)/0.55)] transition-all duration-200">
                     <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://gitlab.com/afestupinanp" aria-label="GitLab link" target="_blank" rel="noopener noreferrer" class="hover:text-primary hover:drop-shadow-[0_0_8px_rgb(var(--color-primary)/0.55)] transition-all duration-200">
+                    <i class="fa-brands fa-gitlab"></i>
                 </a>
                 <a href="https://linkedin.com/in/andrespelaez00" aria-label="LinkedIn link" target="_blank" rel="noopener noreferrer" class="hover:text-primary hover:drop-shadow-[0_0_8px_rgb(var(--color-primary)/0.55)] transition-all duration-200">
                     <i class="fa-brands fa-linkedin"></i>
