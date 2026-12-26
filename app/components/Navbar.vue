@@ -10,10 +10,11 @@ const shouldAddClass = ref(false);
 const isMenuOpen = ref(false);
 
 const { t } = useI18n();
+const config = useRuntimeConfig();
 
 const contactMailto = computed(
   () =>
-    `mailto:andres.pelaez00@hotmail.com?subject=${encodeURIComponent(t("navbar.contact-subject"))}`,
+    `mailto:${config.public.emailAddress}?subject=${encodeURIComponent(t("navbar.contact-subject"))}`,
 );
 
 const route = useRoute();
@@ -81,7 +82,7 @@ onMounted(() => {
         class="flex items-center gap-2 text-base transition-all duration-300"
       >
         <a
-          href="https://x.com/andrespelaez00"
+          :href="config.public.socialX"
           aria-label="Twitter/X link"
           target="_blank"
           rel="noopener noreferrer"
@@ -90,7 +91,7 @@ onMounted(() => {
           <i class="fa-brands fa-x-twitter"></i>
         </a>
         <a
-          href="https://github.com/afestupinanp"
+          :href="config.public.socialGithub"
           aria-label="GitHub link"
           target="_blank"
           rel="noopener noreferrer"
@@ -99,7 +100,7 @@ onMounted(() => {
           <i class="fa-brands fa-github"></i>
         </a>
         <a
-          href="https://gitlab.com/afestupinanp"
+          :href="config.public.socialGitlab"
           aria-label="GitLab link"
           target="_blank"
           rel="noopener noreferrer"
@@ -108,7 +109,7 @@ onMounted(() => {
           <i class="fa-brands fa-gitlab"></i>
         </a>
         <a
-          href="https://linkedin.com/in/andrespelaez00"
+          :href="config.public.socialLinkedin"
           aria-label="LinkedIn link"
           target="_blank"
           rel="noopener noreferrer"
@@ -175,7 +176,7 @@ onMounted(() => {
         class="flex items-center gap-2 lg:gap-3 mr-2 lg:mr-4 text-lg lg:text-xl transition-all duration-300"
       >
         <a
-          href="https://x.com/andrespelaez00"
+          :href="config.public.socialX"
           aria-label="Twitter/X link"
           target="_blank"
           rel="noopener noreferrer"
@@ -184,7 +185,7 @@ onMounted(() => {
           <i class="fa-brands fa-x-twitter"></i>
         </a>
         <a
-          href="https://github.com/afestupinanp"
+          :href="config.public.socialGithub"
           aria-label="GitHub link"
           target="_blank"
           rel="noopener noreferrer"
@@ -193,7 +194,7 @@ onMounted(() => {
           <i class="fa-brands fa-github"></i>
         </a>
         <a
-          href="https://gitlab.com/afestupinanp"
+          :href="config.public.socialGitlab"
           aria-label="GitLab link"
           target="_blank"
           rel="noopener noreferrer"
@@ -202,7 +203,7 @@ onMounted(() => {
           <i class="fa-brands fa-gitlab"></i>
         </a>
         <a
-          href="https://linkedin.com/in/andrespelaez00"
+          :href="config.public.socialLinkedin"
           aria-label="LinkedIn link"
           target="_blank"
           rel="noopener noreferrer"

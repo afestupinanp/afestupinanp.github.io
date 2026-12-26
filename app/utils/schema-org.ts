@@ -2,7 +2,7 @@ import type BlogPostingSchemaInput from "@/types/BlogPostingSchemaInput";
 import type BreadcrumbItem from "@/types/BreadcrumbItem";
 import type JsonLdSchema from "@/types/JsonLdSchema";
 
-const BASE_URL = "https://afestupinanp.pages.dev";
+const getBaseUrl = () => useRuntimeConfig().public.baseUrl;
 
 export const useSchema = (schema: JsonLdSchema | JsonLdSchema[]) => {
   const schemas = Array.isArray(schema) ? schema : [schema];
@@ -24,7 +24,7 @@ export const createWebsiteSchema = () => {
     "@type": "WebSite",
     name: "Andrés Felipe Estupiñan Peláez",
     alternateName: "Andrés Peláez",
-    url: BASE_URL,
+    url: getBaseUrl(),
     description:
       "Personal portfolio and blog of Andrés Felipe Estupiñan Peláez, a software engineer.",
     inLanguage: ["en-US", "es-ES"],
@@ -39,7 +39,7 @@ export const createPersonSchema = () => {
     givenName: "Andrés Felipe",
     familyName: "Estupiñan Peláez",
     alternateName: "Andrés Peláez",
-    url: BASE_URL,
+    url: getBaseUrl(),
     jobTitle: "Full Stack Software Developer",
     knowsAbout: [
       "JavaScript",
@@ -85,7 +85,7 @@ export const createProfilePageSchema = () => {
     name: "About Me - Andrés Peláez",
     description:
       "Get to know Andrés Felipe Estupiñan Peláez, learn how his career began and his academic titles.",
-    url: `${BASE_URL}/about`,
+    url: `${getBaseUrl()}/about`,
     mainEntity: createPersonSchema(),
   };
 };
@@ -96,13 +96,13 @@ export const createBlogPostingSchema = (post: BlogPostingSchemaInput) => {
     "@type": "BlogPosting",
     headline: post.title,
     description: post.description,
-    url: `${BASE_URL}${post.path}`,
+    url: `${getBaseUrl()}${post.path}`,
     ...(post.date && { datePublished: post.date }),
     ...(post.image?.startsWith("http") ? { image: post.image } : {}),
     author: {
       "@type": "Person",
       name: "Andrés Felipe Estupiñan Peláez",
-      url: BASE_URL,
+      url: getBaseUrl(),
     },
     publisher: {
       "@type": "Person",
@@ -110,7 +110,7 @@ export const createBlogPostingSchema = (post: BlogPostingSchemaInput) => {
     },
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `${BASE_URL}${post.path}`,
+      "@id": `${getBaseUrl()}${post.path}`,
     },
   };
 };
@@ -123,7 +123,7 @@ export const createBreadcrumbSchema = (items: BreadcrumbItem[]) => {
       "@type": "ListItem",
       position: index + 1,
       name: item.name,
-      item: `${BASE_URL}${item.path}`,
+      item: `${getBaseUrl()}${item.path}`,
     })),
   };
 };
@@ -134,6 +134,6 @@ export const createBlogSchema = () => {
     "@type": "Blog",
     name: "Andrés Peláez - Blog",
     description: "Exploring personal topics and engineering.",
-    url: `${BASE_URL}/blog`,
+    url: `${getBaseUrl()}/blog`,
   };
 };

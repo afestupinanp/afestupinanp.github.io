@@ -1,5 +1,6 @@
 <script setup lang="ts">
 const { t, locales, getLocaleMessage } = useI18n();
+const config = useRuntimeConfig();
 
 const { typedName, typedJob, isTypingDone, isJobTypingDone } = useTypingAnimation(
   () => t("home.welcoming"),
@@ -55,7 +56,7 @@ const allJobs = computed(() =>
       >
         <div class="flex items-center justify-center gap-3 text-2xl">
           <a
-            href="https://x.com/andrespelaez00"
+            :href="config.public.socialX"
             aria-label="Twitter/X link"
             target="_blank"
             rel="noopener noreferrer"
@@ -64,7 +65,7 @@ const allJobs = computed(() =>
             <i class="fa-brands fa-x-twitter"></i>
           </a>
           <a
-            href="https://github.com/afestupinanp"
+            :href="config.public.socialGithub"
             aria-label="GitHub link"
             target="_blank"
             rel="noopener noreferrer"
@@ -73,7 +74,7 @@ const allJobs = computed(() =>
             <i class="fa-brands fa-github"></i>
           </a>
           <a
-            href="https://gitlab.com/afestupinanp"
+            :href="config.public.socialGitlab"
             aria-label="GitLab link"
             target="_blank"
             rel="noopener noreferrer"
@@ -82,7 +83,7 @@ const allJobs = computed(() =>
             <i class="fa-brands fa-gitlab"></i>
           </a>
           <a
-            href="https://linkedin.com/in/andrespelaez00"
+            :href="config.public.socialLinkedin"
             aria-label="LinkedIn link"
             target="_blank"
             rel="noopener noreferrer"
